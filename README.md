@@ -1,8 +1,8 @@
-# Hi, I’m Bruno de Freitas 👋
+# Hi, I’m Bruno 👋
 
-**Tech Lead at UBS Brazil · Backend & Systems Architecture · Applied AI**
+**Tech Lead · Backend & Systems Architecture · Applied AI**
 
-I’m a hands-on software engineer building and supporting backend systems for financial services. I lead technical decisions, design APIs and integrations, and help modernize systems that teams rely on in production.
+I’m a hands-on software engineer building and supporting backend systems. I lead technical decisions, design APIs and integrations, and help modernize systems that teams rely on in production.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunofreitasv/)
 
