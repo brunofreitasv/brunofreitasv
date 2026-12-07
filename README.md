@@ -1,29 +1,9 @@
-# Welcome to my corner! 
+# Hi, I’m Bruno 👋
 
-## Hello, I'm Bruno 👋
+I’m a hands-on Tech Lead at UBS Brazil. I lead technical decisions and help build, modernize, and support backend systems for financial services.
 
-Automation and Control Engineer with a passion for technology and innovation. Currently, I'm focused on software development as part of the UBS Brazil team. I'm constantly seeking challenges that drive growth and evolution.
+- **Backend & architecture:** C#, .NET, ASP.NET Core, APIs, integrations, and SQL Server.
+- **Applied AI:** I led the technical development of AccessPilot, a hackathon MVP that used React, Python, and LangChain to map natural-language requests to access profiles.
+- **Projects:** [Readline](https://github.com/brunofreitasv/Readline), a bilingual technical blog with a private studio for drafting, AI-assisted review, and publishing. At RoboFEI, I worked on an autonomous service robot and researched synthetic training data for object detection.
 
-### 📚 **My Expertise**
-
-Committed to continuous growth. My current competencies include:
-
-- Backend Development: ASP.NET Core, Web APIs, Hexagonal Architecture, Clean Architecture, Domain-Driven Design (DDD), Test-Driven Development (TDD)
-- Frontend Development: HTML, CSS, JavaScript, Angular, React
-- Additional Proficiencies: SQL, Python, Java, MATLAB, C++
-
-## Background
-
-I started out in Automation and Control Engineering, diving deep into robotics and AI projects. Along the way, I discovered my passion for software architecture and backend development. Since then, I have been building high-impact solutions and leading my team through complex system modernizations.
-
-Technology enthusiast with a deep interest in AI, blockchain, and the intersection of innovative technology with real-world applications. Additionally, I am a former robotics competitor, representing my university in international competitions.
-
-I am looking forward to contributing to innovative projects and expanding my knowledge.
-
-📫 **Let's Connect?**
-
-Feel free to find me on other platforms:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/brunofreitasv/)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=brunofreitasv&theme=bear&background=000&border=30A3DC&dates=FFF)](https://git.io/streak-stats)
+[LinkedIn](https://www.linkedin.com/in/brunofreitasv/)
